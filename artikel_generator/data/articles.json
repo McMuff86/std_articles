@@ -1,0 +1,98 @@
+{
+  "articles": [
+    {
+      "id": "pm-ei-kvz-hdf-2490-900-53",
+      "name": "Rahmenkanteln mit HDF Deck"
+    },
+    {
+      "id": "pd-we-U570-vl",
+      "name": "Standard Platte Weiss"
+    },
+    {
+      "id": "tb-r-vea-sm-0051-e0-01-51",
+      "name": "Türblatt Vollspan VS51, EI30, Alu"
+    },
+    {
+      "id": "tb-r-spl-sm-0051-e0-01-51",
+      "name": "Türblatt Schall Plus 51, EI00"
+    },
+    {
+      "id": "tb-r-sea-sm-0051-e0-01-51",
+      "name": "Türblatt Schall 51, EI30, Alu"
+    },
+    {
+      "id": "tb-sc-gl-tr-1834-d70-n8-dl",
+      "name": "Schloss Treplan 1834, DL, D70, N8"
+    },
+    {
+      "id": "tb-sc-gl-tr-1834-d70-n8-dr",
+      "name": "Schloss Treplan 1834, DR, D70, N8"
+    },
+    {
+      "id": "tb-sc-gl-rz-1102-d60-n8-dl",
+      "name": "Schloss 1102, DL, RZ, D60, N8"
+    },
+    {
+      "id": "tb-sc-gl-rz-1102-d60-n8-dr",
+      "name": "Schloss 1102, DR, RZ, D60, N8"
+    },
+    {
+      "id": "pd-kr-u-0190-pe-19-wb",
+      "name": "D-Spa Krono U 190 PE Schwarz, 19 mm"
+    },
+    {
+      "id": "tb-eb-sp-ts-40-90-vp",
+      "name": "Türspion 190°, 40-90 mm, verchromt poliert"
+    },
+    {
+      "id": "tb-ro-sud-rz-sic-55-es",
+      "name": "Schutzrosette Südmetall RZ-Sicura, 55mm"
+    },
+    {
+      "id": "ra-sb-ef-gl-b-1150-702",
+      "name": "Schliessblech Glutz Typ 1150.702 Stegbreite 5.5"
+    },
+    {
+      "id": "ra-sb-ri-gl-b-1153-720",
+      "name": "Riegel-Schliessblech Glutz B-1153/1155.720 UD"
+    },
+    {
+      "id": "ra-sb-ef-gl-b-1151-712",
+      "name": "Einfrässchliessblech Glutz B-1151.712 /Steg 3.7"
+    },
+    {
+      "id": "tb-ro-gl-5632c-em",
+      "name": "Drückerrosette Glutz 5632 C, Topaz",
+      "image_path": "tb-ro-gl-5632c-em.jpg",
+      "cad_3dm_path": "C:\\Users\\adrian.muff\\source\\repos\\std_articles\\artikel_generator\\assets\\cad\\GLUTZ Topaz 5632C_5332C komplett RZ.3dm"
+    },
+    {
+      "id": "tb-ro-gl-bb-5332c-em",
+      "name": "Schlüsselrosette Glutz 5332 C Topaz, BB"
+    },
+    {
+      "id": "tb-ro-gl-rz-5332c-em",
+      "name": "Schlüsselrosette Glutz Topaz 5332 C, RZ"
+    },
+    {
+      "id": "ra-eb-it-lxpsk-15-2-sw",
+      "name": "Intumex Aufschaumstreifen 15x2mm, anthrazit, 100m"
+    },
+    {
+      "id": "tb-eb-pl-stan-us-835",
+      "name": "Planet US Silikon Standart 835mm"
+    },
+    {
+      "id": "dr-zu-vs-sta-110-n8-wb",
+      "name": "Verbindungsstift 110/8mm"
+    },
+    {
+      "id": "dr-zu-vs-sta-120-n9-wb",
+      "name": "Verbindungsstift 120/9mm"
+    },
+    {
+      "id": "tb-r-ses-sm-0051-e0-01-51",
+      "name": "Türblatt Schall 51, EI30"
+    }
+  ]
+}
